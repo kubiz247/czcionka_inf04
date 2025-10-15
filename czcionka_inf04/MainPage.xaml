@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="czcionka_inf04.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Margin="20"
+            Spacing="25">
+            <Label
+                Text="Właściwości czcionki"
+                FontSize="Large"
+                FontAttributes="Bold"
+                TextColor="White"
+                BackgroundColor="#558B2F" />
+            <Label
+                Text="Rozmiar: "
+                FontSize="Medium"
+                x:Name="rozmiar" />
+            <Slider 
+                x:Name="sliderRozmiar" 
+                Minimum="0" 
+                Maximum="40" 
+                ValueChanged="OnSliderRozmiarValueChanged"/>
+            <Label
+                Text="Dzień dobry" 
+                x:Name="czcionkaRozmiar" />
+            <Button
+                x:Name="NextBtn"
+                Text=">>" 
+                Clicked="OnCounterClicked"
+                HorizontalOptions="Center" 
+                VerticalOptions="Center"
+                FontAttributes="Bold"
+                TextColor="White"
+                BackgroundColor="#558B2F"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
